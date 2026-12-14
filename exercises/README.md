@@ -4,13 +4,9 @@ Topic-based practice questions, classic exam problems, and detailed solutions fo
 
 ## Available Problem Sets
 
-- **[Data Structures — Exercises & Solutions (`题目与答案汇总.md`)](./data-structures/题目与答案汇总.md)** — 25 curated problems with step-by-step answers and explanations covering:
-  1. Linear Lists & Linked Lists (Q1–Q10)
-  2. Stacks & Queues (Q11–Q12)
-  3. Arrays & Matrix Compression (Q13)
-  4. Trees, Binary Trees, Huffman Coding & BSTs (Q14–Q24)
-  5. Graphs (Q25)
+- **[Data Structures (`data-structures/`)](./data-structures/)** — 25 curated problems with explanations (`题目与答案汇总.md`), course homework decks, 2022–2023 past exams (`EBU4208` / `BBU4208`), and 408 postgraduate practice problems.
 - **[Introduction to AI (`intro-to-ai/`)](./intro-to-ai/)** — Weekly tutorials with solutions (Weeks 1–4), 2022 past exams (regular, concise, and deferred), calculation problems (`AI计算题.pdf`), and practice sets (`做题！.pdf`).
+- **[Marxism (`marxism/`)](./marxism/)** — 1,000-question bank (full, condensed, explanations) and key-label ("帽子题") drills.
 
 ## Contributing Problems
 

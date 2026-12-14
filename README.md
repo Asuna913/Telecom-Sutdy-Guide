@@ -19,11 +19,16 @@ Welcome to **Telecom Study Guide**, an open-source repository dedicated to helpi
 
 ## 🔥 Available Courses & Resources
 
-| Course | Study Notes | Course Code | Exercises & Solutions |
+| Course / Topic | Notes, Slides & Books | Course Code & Projects | Exercises & Past Exams |
 | :--- | :--- | :--- | :--- |
-| **Data Structures (数据结构)** | [学习笔记本.md](./books-and-notes/data-structures/学习笔记本.md) | [C Implementations (20 files)](./code/data-structures/) | [题目与答案汇总.md](./exercises/data-structures/题目与答案汇总.md) |
-| **Introduction to AI (AI导论)** | [Slides & Final Review (7 PDFs)](./books-and-notes/intro-to-ai/) | _N/A_ | [Tutorials, Past Exams & Drills (15 PDFs)](./exercises/intro-to-ai/) |
-| **Signals & Systems** | _Coming soon_ | _Coming soon_ | _Coming soon_ |
+| **Data Structures (数据结构)** | [Notebook, Slides & Wangdao 408](./books-and-notes/data-structures/) | [C Implementations (20 files) & Code Doc](./code/data-structures/) | [25 Q&As, Homework, Past Exams & 408](./exercises/data-structures/) |
+| **Signals & Systems (信号与系统)** | [Lecture Slides (13 PDFs) & Textbook](./books-and-notes/signals-and-systems/) | _Coming soon_ | _Coming soon_ |
+| **Analog Electronic Circuits (电子电路基础 / 模电)** | [Lecture Slides (6 PDFs) & Ch.1–8 Notes](./books-and-notes/analog-electronics/) | _Coming soon_ | _Coming soon_ |
+| **Introduction to AI (AI导论 / EBU4213)** | [Slides & Final Review (7 PDFs)](./books-and-notes/intro-to-ai/) | [EBU4213 AI Project Starter](./code/ebu4213-ai-project/) | [Tutorials, Past Exams & Drills (15 PDFs)](./exercises/intro-to-ai/) |
+| **C Programming (C语言)** | _See code README_ | [Snake AI & Win32 GUI Project](./code/c-language/snake/) | _N/A_ |
+| **Enterprise Management (企业管理)** | [Review Notes & Group Project Brief](./books-and-notes/enterprise-management/) | _N/A_ | _N/A_ |
+| **Marxism (马原)** | [Mind Maps, Handbooks & Summaries](./books-and-notes/marxism/) | _N/A_ | [1000-Question Bank & Drills](./exercises/marxism/) |
+| **Paper Reading (论文阅读)** | [SafeVLA Presentation](./books-and-notes/paper-reading/) | _N/A_ | _N/A_ |
 | **Digital Signal Processing (DSP)** | _Coming soon_ | _Coming soon_ | _Coming soon_ |
 | **Communication Principles** | _Coming soon_ | _Coming soon_ | _Coming soon_ |
 | **Computer Networks** | _Coming soon_ | _Coming soon_ | _Coming soon_ |
@@ -35,19 +40,25 @@ Welcome to **Telecom Study Guide**, an open-source repository dedicated to helpi
 ```text
 ├── study-guides/                  # Learning roadmaps, study tips, and course advice
 │   └── README.md
-├── code/                          # Course labs, simulations, and algorithm implementations
+├── code/                          # Course labs, projects, and algorithm implementations
 │   ├── README.md
-│   └── data-structures/           # C implementations (LinkList, StackAndQueue, Tree, search)
-├── books-and-notes/               # Recommended reading lists, study notes, and slides
+│   ├── c-language/snake/          # C Snake OJ AI + Win32 GUI game
+│   ├── data-structures/           # C implementations (LinkList, StackAndQueue, Tree, search)
+│   └── ebu4213-ai-project/        # EBU4213 guided AI coursework starter & notebook
+├── books-and-notes/               # Textbooks, lecture slides, study notes, and seminars
 │   ├── README.md
-│   ├── data-structures/
-│   │   └── 学习笔记本.md
-│   └── intro-to-ai/               # AI导论 lecture slides & final review sheet
-├── exercises/                     # Practice problems, tutorials, past exams, and solutions
+│   ├── analog-electronics/        # 电子电路基础 / 模电 slides & Ch.1–8 notes
+│   ├── data-structures/           # 学习笔记本.md, course slides & Wangdao 408 notes
+│   ├── enterprise-management/     # 企业管理 review notes & group assignment brief
+│   ├── intro-to-ai/               # AI导论 lecture slides & final review sheet
+│   ├── marxism/                   # 马原 mind maps, memorization handbook & summaries
+│   ├── paper-reading/             # Paper reading presentations (SafeVLA)
+│   └── signals-and-systems/       # 信号与系统 lecture slides & textbook
+├── exercises/                     # Practice problems, tutorials, homework, and past exams
 │   ├── README.md
-│   ├── data-structures/
-│   │   └── 题目与答案汇总.md
-│   └── intro-to-ai/               # AI导论 tutorials, past exams & calculation sets
+│   ├── data-structures/           # 题目与答案汇总.md, homework, past exams & 408 drills
+│   ├── intro-to-ai/               # AI导论 tutorials, past exams & calculation sets
+│   └── marxism/                   # 马原 1000-question bank & drills
 ├── .gitignore
 ├── LICENSE
 └── README.md
