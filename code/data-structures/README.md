@@ -43,6 +43,9 @@ Hands-on C source files accompanying the [Data Structures Study Notebook](../../
 | :--- | :--- |
 | [`sequential_search.c`](./search/sequential_search.c) | Sequential search on a static search table |
 
+### 6. Full Code Compilation
+- [`所有代码.docx`](./所有代码.docx) — Consolidated Data Structures code reference document
+
 ## How to Compile & Run
 
 Using `gcc` (MinGW on Windows, or standard GCC/Clang on macOS/Linux):
