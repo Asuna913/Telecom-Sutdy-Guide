@@ -1,0 +1,1 @@
+Add six original photographs and record their details in campus_photo_log.csv. Do not upload identifiable images to public GenAI tools.

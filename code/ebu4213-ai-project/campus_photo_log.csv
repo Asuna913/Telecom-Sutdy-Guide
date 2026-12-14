@@ -1,0 +1,7 @@
+filename,campus,canteen_building,floor_area,capture_date,item_description,observed_category,food_only,mixed_soiled,supported_single,expected_action,score_material,comments
+floor1.jpg,campus,floor,Floor area,29-Oct-26,Test,cardboard,FALSE,FALSE,TRUE,Recyclable candidate,TRUE,
+floor2.jpg,campus,floor,Floor area,29-Oct-26,Test,cardboard,FALSE,FALSE,TRUE,Recyclable candidate,TRUE,
+food1.jpg,campus,floor,Floor area,29-Oct-26,Test,,FALSE,TRUE,FALSE,Ask canteen staff,FALSE,
+food2.jpg,campus,floor,Floor area,29-Oct-26,Test,,TRUE,FALSE,FALSE,Food waste route,FALSE,
+laptop1.jpg,campus,floor,Floor area,29-Oct-26,Test,metal,FALSE,FALSE,TRUE,Ask canteen staff,TRUE,
+toycar1.jpg,campus,floor,Floor area,30-Oct-26,Test,plastic,FALSE,FALSE,TRUE,Recyclable candidate,TRUE,

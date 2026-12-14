@@ -1,0 +1,61 @@
+{
+  "original_images": 2527,
+  "prepared_images": 2521,
+  "excluded_conflicting_duplicates": [
+    "dataset-resized/glass/glass115.jpg",
+    "dataset-resized/glass/glass176.jpg",
+    "dataset-resized/glass/glass389.jpg",
+    "dataset-resized/metal/metal91.jpg",
+    "dataset-resized/plastic/plastic152.jpg",
+    "dataset-resized/plastic/plastic332.jpg"
+  ],
+  "class_counts": {
+    "cardboard": 403,
+    "glass": 498,
+    "metal": 409,
+    "paper": 594,
+    "plastic": 480,
+    "trash": 137
+  },
+  "split_counts": {
+    "train": 1764,
+    "test": 379,
+    "validation": 378
+  },
+  "counts_by_class_and_split": {
+    "cardboard": {
+      "train": 282,
+      "test": 61,
+      "validation": 60
+    },
+    "glass": {
+      "test": 75,
+      "train": 348,
+      "validation": 75
+    },
+    "metal": {
+      "validation": 61,
+      "train": 286,
+      "test": 62
+    },
+    "paper": {
+      "train": 416,
+      "validation": 89,
+      "test": 89
+    },
+    "plastic": {
+      "test": 72,
+      "train": 336,
+      "validation": 72
+    },
+    "trash": {
+      "train": 96,
+      "test": 20,
+      "validation": 21
+    }
+  },
+  "original_archive_sha256": "0bf472790f8b20e5c950d5b5012a9d38af0d3392efd65f8ce171334fc16b07c2",
+  "split_seed": 42,
+  "split_method": "Stratified 70/15/15 approximately; integer rounding; fixed manifests",
+  "source": "https://raw.githubusercontent.com/garythung/trashnet/master/data/dataset-resized.zip"
+}
