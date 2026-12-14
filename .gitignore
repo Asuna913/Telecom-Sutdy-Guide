@@ -21,6 +21,8 @@
 
 # OS generated files
 .DS_Store
+__MACOSX/
+._*
 Thumbs.db
 desktop.ini
 

@@ -10,6 +10,7 @@ Topic-based practice questions, classic exam problems, and detailed solutions fo
   3. Arrays & Matrix Compression (Q13)
   4. Trees, Binary Trees, Huffman Coding & BSTs (Q14–Q24)
   5. Graphs (Q25)
+- **[Introduction to AI (`intro-to-ai/`)](./intro-to-ai/)** — Weekly tutorials with solutions (Weeks 1–4), 2022 past exams (regular, concise, and deferred), calculation problems (`AI计算题.pdf`), and practice sets (`做题！.pdf`).
 
 ## Contributing Problems
 

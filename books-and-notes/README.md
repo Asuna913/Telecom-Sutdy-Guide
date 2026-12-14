@@ -2,9 +2,10 @@
 
 Curated study notebooks, cheat sheets, and recommended reading lists for Telecommunications Engineering courses.
 
-## Study Notes
+## Study Notes & Lecture Slides
 
 - **[Data Structures Study Notebook (`学习笔记本.md`)](./data-structures/学习笔记本.md)** — Covers Linear Lists & Linked Lists, Stacks & Queues, Matrix Compression, Trees & Binary Trees, Graphs, and Searching & Sorting, with direct links to runnable C code.
+- **[Introduction to AI (`intro-to-ai/`)](./intro-to-ai/)** — Week 1–4 lecture slides, Ethics in AI slides, review PPT, and condensed final-exam review guide (`期末周速背.pdf`).
 
 ## Recommended Reading List (Starter Roadmap)
 

@@ -22,6 +22,7 @@ Welcome to **Telecom Study Guide**, an open-source repository dedicated to helpi
 | Course | Study Notes | Course Code | Exercises & Solutions |
 | :--- | :--- | :--- | :--- |
 | **Data Structures (数据结构)** | [学习笔记本.md](./books-and-notes/data-structures/学习笔记本.md) | [C Implementations (20 files)](./code/data-structures/) | [题目与答案汇总.md](./exercises/data-structures/题目与答案汇总.md) |
+| **Introduction to AI (AI导论)** | [Slides & Final Review (7 PDFs)](./books-and-notes/intro-to-ai/) | _N/A_ | [Tutorials, Past Exams & Drills (15 PDFs)](./exercises/intro-to-ai/) |
 | **Signals & Systems** | _Coming soon_ | _Coming soon_ | _Coming soon_ |
 | **Digital Signal Processing (DSP)** | _Coming soon_ | _Coming soon_ | _Coming soon_ |
 | **Communication Principles** | _Coming soon_ | _Coming soon_ | _Coming soon_ |
@@ -37,14 +38,16 @@ Welcome to **Telecom Study Guide**, an open-source repository dedicated to helpi
 ├── code/                          # Course labs, simulations, and algorithm implementations
 │   ├── README.md
 │   └── data-structures/           # C implementations (LinkList, StackAndQueue, Tree, search)
-├── books-and-notes/               # Recommended reading lists, study notes, and cheat sheets
+├── books-and-notes/               # Recommended reading lists, study notes, and slides
 │   ├── README.md
-│   └── data-structures/
-│       └── 学习笔记本.md
-├── exercises/                     # Practice problems, assignments, and worked solutions
+│   ├── data-structures/
+│   │   └── 学习笔记本.md
+│   └── intro-to-ai/               # AI导论 lecture slides & final review sheet
+├── exercises/                     # Practice problems, tutorials, past exams, and solutions
 │   ├── README.md
-│   └── data-structures/
-│       └── 题目与答案汇总.md
+│   ├── data-structures/
+│   │   └── 题目与答案汇总.md
+│   └── intro-to-ai/               # AI导论 tutorials, past exams & calculation sets
 ├── .gitignore
 ├── LICENSE
 └── README.md
